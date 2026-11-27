@@ -9,9 +9,9 @@ The complete Android Studio project has been analyzed, documented, and uploaded 
 ## 📦 Repository Information
 
 - **Repository Name**: `offline-voice-assistant`
-- **Owner**: `vikrant-project`
+- **Owner**: `dreamagent-xyz`
 - **Visibility**: **Private** ✅
-- **URL**: https://github.com/vikrant-project/offline-voice-assistant
+- **URL**: https://github.com/dreamagent-xyz/offline-voice-assistant
 - **Language**: Java
 - **License**: MIT
 
@@ -172,7 +172,7 @@ Comprehensive contribution guide including:
 ## 🔐 Security & Privacy
 
 ### Credentials Used
-- GitHub Username: `vikrant-project`
+- GitHub Username: `dreamagent-xyz`
 - Personal Access Token: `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`
 - Repository Visibility: **Private** ✅
 
@@ -280,9 +280,9 @@ If you want to enhance the repository further:
 
 ## 📞 Repository Access
 
-**Private Repository URL**: https://github.com/vikrant-project/offline-voice-assistant
+**Private Repository URL**: https://github.com/dreamagent-xyz/offline-voice-assistant
 
-**Access**: Only you (vikrant-project) can see this repository as it's set to private.
+**Access**: Only you (dreamagent-xyz) can see this repository as it's set to private.
 
 **To Share**: Go to Settings → Manage Access → Invite collaborators
 

@@ -3,7 +3,7 @@
 [![Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://android.com)
 [![API](https://img.shields.io/badge/API-24%2B-brightgreen.svg)](https://android-arsenal.com/api?level=24)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-2.0-orange.svg)](https://github.com/vikrant-project/offline-voice-assistant)
+[![Version](https://img.shields.io/badge/Version-2.0-orange.svg)](https://github.com/dreamagent-xyz/offline-voice-assistant)
 
 > **A powerful, privacy-focused offline voice assistant for Android that works without internet connection. Control your phone, get information, and stay productive with just your voice.**
 
@@ -178,7 +178,7 @@ Control every aspect of your Android device through voice commands - from openin
 
 ```bash
 # Clone the repository
-git clone https://github.com/vikrant-project/offline-voice-assistant.git
+git clone https://github.com/dreamagent-xyz/offline-voice-assistant.git
 
 # Navigate to project directory
 cd offline-voice-assistant
@@ -192,7 +192,7 @@ cd offline-voice-assistant
 
 ### Method 2: Install APK
 
-1. Download the latest APK from the [Releases](https://github.com/vikrant-project/offline-voice-assistant/releases) page
+1. Download the latest APK from the [Releases](https://github.com/dreamagent-xyz/offline-voice-assistant/releases) page
 2. Enable "Install from Unknown Sources" in your device settings
 3. Open the downloaded APK file
 4. Follow the installation prompts
@@ -507,7 +507,7 @@ git push origin feature/your-feature-name
 
 ### Getting Help
 
-- **GitHub Issues**: [Report a bug](https://github.com/vikrant-project/offline-voice-assistant/issues)
+- **GitHub Issues**: [Report a bug](https://github.com/dreamagent-xyz/offline-voice-assistant/issues)
 - **Telegram Channel**: [@soulcrack](https://t.me/soulcrack)
 - **Email**: support@example.com (update with actual email)
 
@@ -576,8 +576,8 @@ SOFTWARE.
 
 ### Connect With Us
 
-- **GitHub**: [vikrant-project](https://github.com/vikrant-project)
-- **Issues**: [Report bugs or request features](https://github.com/vikrant-project/offline-voice-assistant/issues)
+- **GitHub**: [dreamagent-xyz](https://github.com/dreamagent-xyz)
+- **Issues**: [Report bugs or request features](https://github.com/dreamagent-xyz/offline-voice-assistant/issues)
 
 ### Show Your Support
 
